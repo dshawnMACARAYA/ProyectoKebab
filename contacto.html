@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Nuestro contacto</title>
+        <link rel="stylesheet" href="css/estilos.css">
+    </head>
+
+    <body>
+        <header>
+            <h1>Kebab de los Dioses</h1>
+            <p>Un kebab para gobernarlos a todos.</p>
+        </header>
+
+        <nav>
+            <a href="index.html">inicio</a>
+            <a href="menu.html">carta</a>
+            <a href="nosotros.html">nosotros</a>
+            <a href="contacto.html">pedidos</a>
+        </nav>
+
+        <main>
+           <h2>Realiza tu pedido divino</h2>
+            <p>Rellena el formulario antes de que Zeus se quede sin salsa.</p>
+            <form class="pedido">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <label for="producto">Elige tu producto:</label>
+                <select id="producto" name="producto">
+
+                <option>kebab del machete ancestral</option>
+                <option>Durum blanco masivo</option>
+                <option> Mango wholesome</option>
+                </select>
+
+                <label for="cantidad">Cantidad:</label>
+                <input type="number" id="cantidad" name="cantidad" min="1" max="67" value="1"
+
+                  <label for="comentarios">Peticiones especiales:</label>
+                 <textarea id="comentarios" name="comentarios" rows="4"></textarea>
+                 <label>
+                  <input type="checkbox" name="salsa">
+                    Cantidades ilegales de salsa blanca
+                  </label>
+
+                 <label>
+                 <input type="checkbox" name="mango" required>
+                 Juro respetar al Mango Wholesome
+                </label>
+
+                 <button type="submit">Invocar mi kebab</button>
+            
+            </form>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Kebab de los dioses</p>
+            <p>Prohibido robar kebabs, eso aqui es sacrilegio,
+            te macheteamos y te llenamos de salsa blanca si lo haces</p>
+        </footer>
+    </body>
+</html>
